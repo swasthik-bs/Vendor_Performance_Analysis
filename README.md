@@ -1,5 +1,6 @@
-# Sales_Data_Ingestion using Python and Power BI by Swasthik BS
-Sales_Data_Ingestion Dashboard analyzing vendor reliability, delivery performance, cost efficiency, and return trends. Built using Power BI with DAX and Power Query to help improve procurement decisions and identify top and low-performing vendors.
+# Global Sales Dashboard — Regional Profitability Analysis
+A Power BI dashboard analyzing **regional sales, profitability, revenue growth, and return trends** across five regional datasets. Built using Power BI, DAX, Excel, and Power Query, the project focuses on data quality, ETL, and business intelligence to identify regional performance patterns and support data-driven decision-making.
+
 
 ## 📂 Project Structure
 ```
@@ -18,30 +19,40 @@ Sales_Data_Ingestion Dashboard analyzing vendor reliability, delivery performanc
 └── README.md
 ```
 
-## 🛠️ Tech Stack
-- **Languages**: Python (Pandas, Matplotlib, Seaborn)
-- **Tools**: Jupyter Notebook, Power BI, Excel
-- **Other**: PDF Reporting
+##  Tech Stack
 
-## 💡 Key Features
-- Automated ingestion and cleaning of vendor sales data
-- Detailed Exploratory Data Analysis (EDA) to identify trends and patterns
-- Python scripts for automated vendor summary reports
-- Interactive and visually rich dashboard built using Power BI
-- Finalized insights compiled in a professional PDF report
+* Tools: Power BI, Excel, Power Query,Jupyter Notebook
+* Analytics: DAX, Data Cleaning, ETL, Data Transformation
+* Other: Business Intelligence, KPI Reporting, Interactive Dashboards
 
-## 🚀 How to Run
+## Dashboard Global Sales Dashboard 
+<img width="1536" height="1024" alt="Global Sales Dashboard" src="https://github.com/user-attachments/assets/b5648042-e43e-4512-8301-83a079b2786c" />
+
+## Key Features
+
+* ETL pipeline to clean and transform **five regional sales datasets**
+* Data quality checks to resolve inconsistencies and compliance-related issues
+* Interactive **Power BI dashboard** for regional sales and profitability analysis
+* DAX measures for **YoY Growth, Profit %, and Return Rate**
+* Regional performance analysis highlighting **APAC revenue and return-rate trends**
+* Self-service dashboard enabling non-technical stakeholders to explore insights
+
+
+## How to Run
 1. Clone the repository
 2. Open Jupyter Notebook and run EDA and analysis notebooks in `/notebooks`
 3. Use `get_vendor_summary.py` to generate vendor summary from data
 4. Open `.pbix` file in Power BI for dashboard view
 5. Review the final report in `/reports`
 
-## 📈 Outputs
-- Sales_Data_Ingestion
-- Vendor performance summary CSV
-- Power BI Dashboard
-- Final insights PDF report
+## Outputs
+
+* Cleaned and transformed **multi-region sales dataset**
+* **Regional profitability and performance analysis**
+* Interactive **Power BI Dashboard**
+* DAX-based **KPI and YoY analysis**
+* Regional insights on **revenue, profit, and return rates**
+
 
 ## 📬 Contact
 For queries or collaboration, feel free to connect via [LinkedIn](https://www.linkedin.com/in/swasthik-bs).
